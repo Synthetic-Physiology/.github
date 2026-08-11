@@ -1,2 +1,86 @@
-# .github
-This repository is the central hub for all the synthetic labwork of my group. (https://orcid.org/0000-0002-3099-526X)
+<div align="center">
+
+# Synthetic Physiology
+
+### Prof. Dr. Katrin Schröder
+
+**Institute for Cardiovascular Physiology · Frankfurt Institute for Advanced Studies (FIAS) · Goethe University Frankfurt**
+
+*From redox signaling to engineered and computational models of physiology | Molecule --> Cell --> Organ --> Organ-System*
+
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--3099--526X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-3099-526X)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Katrin-Schroeder-4)
+[![DZHK](https://img.shields.io/badge/DZHK-Partner_Site_RheinMain-004B87)](https://dzhk.de/)
+[![Institute](https://img.shields.io/badge/VRC-Vascular_Research_Centre-6A0DAD)](https://www.vrc.uni-frankfurt.de/)
+[![Email](https://img.shields.io/badge/Email-Schroeder%40vrc.uni--frankfurt.de-D14836?logo=maildotru&logoColor=white)](mailto:Schroeder@vrc.uni-frankfurt.de)
+
+</div>
+
+---
+
+## About
+
+I am Professor for Medical Physiology at the Institute for Cardiovascular Physiology, Goethe University Frankfurt. I trained as a biologist at the University of Rostock, completed my PhD at Goethe University in 2003 on protein kinase R in interferon-alpha signaling, and habilitated in 2011 on the differential functions of the NADPH oxidases Nox2 and Nox4 in the cardiovascular system at the Goethe-University in Frankfurt.
+
+---
+
+## Research
+
+### Synthetic Physiology
+
+- **Vascular calcification in PAD** — simulation of calcification of vascular smooth muscle cells.
+- **Simulation of the vessel wall in atherosclerosis** — computational modeling of vessel-wall structure and mechanics to capture the initiation and progression of atherosclerotic disease.
+- **Plaque angiogenesis as a materials problem** — modeling atherosclerotic plaque angiogenesis with tissue mechanics and material properties as a core experimental axis, alongside the classical molecular and genetic approaches.
+- **Redox regulation of translation** — extending the "ROS as signal, not just damage" principle from proteins to RNA and translation, treating oxidative marks such as 8-oxoG as *readable* regulatory information rather than pure lesions, and building quantitative models of ROS–RNA interactions.
+
+### Redox signaling
+
+My wet lab's core work concerns the NADPH oxidase (Nox) family, the only enzymes dedicated solely to producing reactive oxygen species (ROS). Against the long-standing view of ROS as purely damaging byproducts, my group has shown that they act as genuine signaling molecules with specific physiological functions.
+
+- **Vascular protection and disease** — Nox4 as a constitutively active, protective source of ROS in the vasculature, with anti-atherosclerotic function, and Nox2-dependent mobilization of endothelial progenitor cells after hypoxia.
+- **Cell fate decisions** — Nox-dependent control of adipocyte and osteoclast differentiation, and of colon epithelial proliferation, with implications for osteoporosis and colorectal cancer.
+- **Genome integrity** — Nox4 as a requirement for physiological recognition of DNA damage, linking its loss to enhanced tumor formation.
+- **Metabolic physiology** — Nox4 in the response to acute exercise, and Nox-dependent H₂O₂ signaling in glucose-stimulated insulin secretion. Impact of NoxO1 on metabolism and differentiation of colon epithelial cells.
+
+---
+
+### Recent Publications *(auto-updated from ORCID)*
+
+<!-- PUBLICATIONS:START -->
+- _This list refreshes automatically — see `scripts/update_publications.py` and the `Update publications` workflow._
+<!-- PUBLICATIONS:END -->
+
+---
+
+Full publication list via [ORCID](https://orcid.org/0000-0002-3099-526X) and [ResearchGate](https://www.researchgate.net/profile/Katrin-Schroeder-4).
+
+
+
+## Professional Societies
+
+[![DPG](https://img.shields.io/badge/Deutsche_Physiologische_Gesellschaft-1A5276)](https://www.physiologische-gesellschaft.de/)
+[![DGK](https://img.shields.io/badge/Deutsche_Gesellschaft_für_Kardiologie-A93226)](https://dgk.org/)
+[![DZHK](https://img.shields.io/badge/DZHK-004B87)](https://dzhk.de/)
+[![SMB](https://img.shields.io/badge/Society_for_Mathematical_Biology-2E7D32)](https://www.smb.org/)
+[![SFRBM](https://img.shields.io/badge/SFRBM-6D4C41)](https://www.sfrbm.org/)
+
+*(Linked based on award history with these societies — please confirm/adjust affiliations, and add others such as IUPS or APS if applicable.)*
+
+---
+
+## Teaching
+
+**Computational Physiology** — a voluntary offering alongside the standard curriculum at Goethe University Frankfurt, open to students who want to go beyond the required coursework. It introduces quantitative and simulation-based approaches to physiological systems, bridging classical physiology with the modeling methods behind the group's Synthetic Physiology projects. Beyond teaching itself, it serves as an entry point into research practice. Students can develop their own questions into work suitable for a conference abstract or even a full research paper or graduate thesis.
+
+---
+
+## Get in Touch
+
+<div align="center">
+
+**Prof. Dr. Katrin Schröder**
+Institut für Kardiovaskuläre Physiologie · Fachbereich Medizin · Goethe-Universität
+Theodor-Stern-Kai 7 · 60590 Frankfurt am Main · Germany
+
+📧 [Schroeder@vrc.uni-frankfurt.de](mailto:Schroeder@vrc.uni-frankfurt.de) · ☎ +49 (0)69 6301 83660
+🔗 [www.vrc.uni-frankfurt.de](https://www.vrc.uni-frankfurt.de) · [DZHK Partner Site RheinMain](https://dzhk.de/)
