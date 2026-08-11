@@ -47,7 +47,14 @@ My wet lab's core work concerns the NADPH oxidase (Nox) family, the only enzymes
 ### Recent Publications *(auto-updated from ORCID)*
 
 <!-- PUBLICATIONS:START -->
-- _This list refreshes automatically — see `scripts/update_publications.py` and the `Update publications` workflow._
+- **[The 11th IUPS Workshop for Physiology Education: “Towards a new global horizon in the teaching of Physiology,” Löwenstein, Germany, September 14–16, 2025](https://doi.org/10.1152/advan.00300.2025)** — Advances in Physiology Education · 2026
+- **[NoxO1 promotes endosome formation and reduces intracellular vesicle processing](https://doi.org/10.1016/j.redox.2025.103973)** — Redox Biology · 2026
+- **[Myeloid HIF1α has only a minor impact on atherosclerosis development](https://doi.org/10.1530/VB-25-0011)** — Vascular Biology · 2026
+- **[Pharmacological Enhancement of Integrated Stress Response Confers Protection in Calcific Aortic Valve Disease](https://doi.org/10.1016/j.jacbts.2025.101433)** — JACC: Basic to Translational Science · 2026
+- **[Sodium-Glucose-Cotransporter-2 Inhibitor Therapy and Intermitted Fasting in Cardiorenal Syndrome: The Role of Glucose-Mediated Oxidative Stress](https://doi.org/10.3390/jcm14030746)** — Journal of Clinical Medicine · 2025
+- **[NoxO1 regulates EGFR signaling by its interaction with Erbin](https://doi.org/10.1016/j.redox.2024.103396)** — Redox Biology · 2024
+- **[Physiologists as medical scientists: An early warning from the German academic system](https://doi.org/10.14814/phy2.70055)** — Physiological Reports · 2024
+- **[Skeletal Phenotyping of Period‐1‐Deficient Melatonin‐Proficient Mice](https://doi.org/10.1111/jpi.70020)** — Journal of Pineal Research · 2024
 <!-- PUBLICATIONS:END -->
 
 ---
