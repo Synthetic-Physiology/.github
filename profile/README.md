@@ -23,26 +23,26 @@
 
 We built computational representations of vascular tissue, cell behavior, and molecular chemistry that let us test mechanistic hypotheses at a scale and speed wet-lab experiments cannot reach, and that feed directly back into which experiments are worth running next.
 
-- **Vascular calcification** — simulation of calcification of vascular smooth muscle cells.
-- **Simulation of the vessel wall in atherosclerosis** — computational modeling of vessel-wall structure and mechanics to capture the initiation and progression of atherosclerotic disease.
-- **Plaque angiogenesis as a materials problem** — modeling atherosclerotic plaque angiogenesis with tissue mechanics and material properties as a core experimental axis, alongside the classical molecular and genetic approaches.
-- **Redox regulation of translation** — extending the "ROS as signal, not just damage" principle from proteins to RNA and translation, treating oxidative marks such as 8-oxoG as *readable* regulatory information rather than pure lesions, and building quantitative models of ROS–RNA interactions.
+- **Vascular calcification** - simulation of calcification of vascular smooth muscle cells.
+- **Simulation of the vessel wall in atherosclerosis** - computational modeling of vessel-wall structure and mechanics to capture the initiation and progression of atherosclerotic disease.
+- **Plaque angiogenesis as a materials problem** - modeling atherosclerotic plaque angiogenesis with tissue mechanics and material properties as a core experimental axis, alongside the classical molecular and genetic approaches.
+- **Redox regulation of translation** - extending the "ROS as signal, not just damage" principle from proteins to RNA and translation, treating oxidative marks such as 8-oxoG as *readable* regulatory information rather than pure lesions, and building quantitative models of ROS–RNA interactions.
 
 ### Redox signaling
 
 Our wet lab's core work concerns the NADPH oxidase (Nox) family, the only enzymes dedicated solely to producing reactive oxygen species (ROS). Against the long-standing view of ROS as purely damaging byproducts, my group has shown that they act as genuine signaling molecules with specific physiological functions.
 
-- **Vascular protection and disease** — Nox4 as a constitutively active, protective source of ROS in the vasculature, with anti-atherosclerotic function, and Nox2-dependent mobilization of endothelial progenitor cells after hypoxia.
-- **Cell fate decisions** — Nox-dependent control of adipocyte and osteoclast differentiation, and of colon epithelial proliferation, with implications for osteoporosis and colorectal cancer.
-- **Genome integrity** — Nox4 as a requirement for physiological recognition of DNA damage, linking its loss to enhanced tumor formation.
-- **Metabolic physiology** — Nox4 in the response to acute exercise, and Nox-dependent H₂O₂ signaling in glucose-stimulated insulin secretion. Impact of NoxO1 on metabolism and differentiation of colon epithelial cells.
+- **Vascular protection and disease** - Nox4 as a constitutively active, protective source of ROS in the vasculature, with anti-atherosclerotic function, and Nox2-dependent mobilization of endothelial progenitor cells after hypoxia.
+- **Cell fate decisions** - Nox-dependent control of adipocyte and osteoclast differentiation, and of colon epithelial proliferation, with implications for osteoporosis and colorectal cancer.
+- **Genome integrity** - Nox4 as a requirement for physiological recognition of DNA damage, linking its loss to enhanced tumor formation.
+- **Metabolic physiology** - Nox4 in the response to acute exercise, and Nox-dependent H₂O₂ signaling in glucose-stimulated insulin secretion. Impact of NoxO1 on metabolism and differentiation of colon epithelial cells.
 
 
 ---
 
 ## Teaching
 
-**Computational Physiology** — a voluntary offering alongside the standard medical curriculum at Goethe University Frankfurt, open to students of all disciplines who want to go beyond the required coursework. It introduces quantitative and simulation-based approaches to physiological systems, bridging classical physiology with the modeling methods behind the group's Synthetic Physiology projects. Beyond teaching itself, it serves as an entry point into research practice. Students can develop their own questions into work suitable for a conference abstract or even a full research paper or graduate thesis.
+**Computational Physiology:**   A voluntary offering alongside the standard medical curriculum at Goethe University Frankfurt, open to students of all disciplines who want to go beyond the required coursework. It introduces quantitative and simulation-based approaches to physiological systems, bridging classical physiology with the modeling methods behind the group's Synthetic Physiology projects. Beyond teaching itself, it serves as an entry point into research practice. Students can develop their own questions into work suitable for a conference abstract or even a full research paper or graduate thesis.
 
 ---
 
