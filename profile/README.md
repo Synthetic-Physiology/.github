@@ -71,7 +71,6 @@ Full publication list via [ORCID](https://orcid.org/0000-0002-3099-526X) and [Re
 [![SMB](https://img.shields.io/badge/Society_for_Mathematical_Biology-2E7D32)](https://www.smb.org/)
 [![SFRBM](https://img.shields.io/badge/SFRBM-6D4C41)](https://www.sfrbm.org/)
 
-*(Linked based on award history with these societies — please confirm/adjust affiliations, and add others such as IUPS or APS if applicable.)*
 
 ---
 
