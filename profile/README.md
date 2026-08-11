@@ -28,7 +28,7 @@ I am Professor for Medical Physiology at the Institute for Cardiovascular Physio
 
 ### Synthetic Physiology
 
-- **Vascular calcification in PAD** — simulation of calcification of vascular smooth muscle cells.
+- **Vascular calcification** — simulation of calcification of vascular smooth muscle cells.
 - **Simulation of the vessel wall in atherosclerosis** — computational modeling of vessel-wall structure and mechanics to capture the initiation and progression of atherosclerotic disease.
 - **Plaque angiogenesis as a materials problem** — modeling atherosclerotic plaque angiogenesis with tissue mechanics and material properties as a core experimental axis, alongside the classical molecular and genetic approaches.
 - **Redox regulation of translation** — extending the "ROS as signal, not just damage" principle from proteins to RNA and translation, treating oxidative marks such as 8-oxoG as *readable* regulatory information rather than pure lesions, and building quantitative models of ROS–RNA interactions.
