@@ -70,7 +70,7 @@ Full publication list via [ORCID](https://orcid.org/0000-0002-3099-526X) and [Re
 
 ## Teaching
 
-**Computational Physiology** — a voluntary offering alongside the standard curriculum at Goethe University Frankfurt, open to students who want to go beyond the required coursework. It introduces quantitative and simulation-based approaches to physiological systems, bridging classical physiology with the modeling methods behind the group's Synthetic Physiology projects. Beyond teaching itself, it serves as an entry point into research practice. Students can develop their own questions into work suitable for a conference abstract or even a full research paper or graduate thesis.
+**Computational Physiology** — a voluntary offering alongside the standard medical curriculum at Goethe University Frankfurt, open to students of all disciplines who want to go beyond the required coursework. It introduces quantitative and simulation-based approaches to physiological systems, bridging classical physiology with the modeling methods behind the group's Synthetic Physiology projects. Beyond teaching itself, it serves as an entry point into research practice. Students can develop their own questions into work suitable for a conference abstract or even a full research paper or graduate thesis.
 
 ---
 
