@@ -68,7 +68,7 @@ Full publication list via [ORCID](https://orcid.org/0000-0002-3099-526X) and [Re
 
 ## About
 
-I am Professor for Medical Physiology at the Institute for Cardiovascular Physiology, Goethe University Frankfurt. I trained as a biologist and completed my PhD at University of Rostock in 2003 on protein kinase R in interferon-alpha signaling. In 2003 I habilitated on the differential functions of the NADPH oxidases Nox2 and Nox4 in the cardiovascular system at the Goethe University in Frankfurt.
+I am Professor for Medical Physiology at the Institute for Cardiovascular Physiology, Goethe University Frankfurt. I trained as a biologist and completed my PhD at the University of Rostock in 2003 on protein kinase R in interferon-alpha signaling. In 2003 I habilitated on the differential functions of the NADPH oxidases Nox2 and Nox4 in the cardiovascular system at the Goethe University in Frankfurt.
 
 ---
 
