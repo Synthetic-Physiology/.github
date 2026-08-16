@@ -4,7 +4,7 @@
 
 ### Prof. Dr. Katrin Schröder
 
-**Institute for Cardiovascular Physiology · Frankfurt Institute for Advanced Studies (FIAS) · Goethe University Frankfurt**
+**Institute for Cardiovascular Physiology · Goethe University Frankfurt**
 
 *From redox signaling to engineered and computational models of physiology | Molecule --> Cell --> Organ --> Organ-System*
 
