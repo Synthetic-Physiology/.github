@@ -4,6 +4,8 @@
 
 ### Prof. Dr. Katrin Schröder
 
+**Frankfurt Institute for Advanced Studies · FIAS**
+
 **Institute for Cardiovascular Physiology · Goethe University Frankfurt**
 
 *From redox signaling to engineered and computational models of physiology | Molecule --> Cell --> Organ --> Organ-System*
@@ -12,6 +14,7 @@
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Katrin-Schroeder-4)
 [![DZHK](https://img.shields.io/badge/DZHK-Partner_Site_RheinMain-004B87)](https://dzhk.de/)
 [![Institute](https://img.shields.io/badge/VRC-Vascular_Research_Centre-6A0DAD)](https://www.vrc.uni-frankfurt.de/)
+[![FIAS](https://img.shields.io/badge/FIAS-Frankfurt_Institute_for_Advanced_Studies-6A0YAD)](https://fias.institute/en/)
 [![Email](https://img.shields.io/badge/Email-Schroeder%40vrc.uni--frankfurt.de-D14836?logo=maildotru&logoColor=white)](mailto:Schroeder@vrc.uni-frankfurt.de)
 
 </div>
