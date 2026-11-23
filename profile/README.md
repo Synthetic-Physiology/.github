@@ -47,6 +47,8 @@ Our wet lab's core work concerns the NADPH oxidase (Nox) family, the only enzyme
 
 **Computational Physiology:**   A voluntary offering alongside the standard medical curriculum at Goethe University Frankfurt, open to students of all disciplines who want to go beyond the required coursework. It introduces quantitative and simulation-based approaches to physiological systems, bridging classical physiology with the modeling methods behind the group's Synthetic Physiology projects. Beyond teaching itself, it serves as an entry point into research practice. Students can develop their own questions into work suitable for a conference abstract or even a full research paper or graduate thesis.
 
+[2026](https://github.com/Synthetic-Physiology/ComputationalPhysiology2026)
+
 ---
 
 
