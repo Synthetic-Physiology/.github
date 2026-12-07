@@ -55,7 +55,7 @@ Our wet lab's core work concerns the NADPH oxidase (Nox) family, the only enzyme
 ### Recent Publications *(auto-updated from ORCID)*
 
 <!-- PUBLICATIONS:START -->
-- **[SIRTing up the ageing heart: NAD+ as therapeutic opportunity?](https://doi.org/10.1093/cvr/cvag281)** — 2026
+- **[SIRTing up the ageing heart: NAD+ as therapeutic opportunity?](https://doi.org/10.1093/cvr/cvag281)** — Cardiovascular Research · 2026
 - **[The 11th IUPS Workshop for Physiology Education: “Towards a new global horizon in the teaching of Physiology,” Löwenstein, Germany, September 14–16, 2025](https://doi.org/10.1152/advan.00300.2025)** — Advances in Physiology Education · 2026
 - **[NOX4 signatures in human abdominal aortic aneurysm reveal links to vascular cell plasticity, extracellular matrix remodeling and inflammation.](https://doi.org/10.1016/j.freeradbiomed.2026.05.299)** — Free radical biology & medicine · 2026
 - **[Models of the human heart for biomedical research: Opportunities and challenges.](https://doi.org/10.14814/phy2.70845)** — Physiological reports · 2026
